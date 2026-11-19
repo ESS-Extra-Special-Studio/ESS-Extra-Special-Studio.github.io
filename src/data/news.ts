@@ -8,6 +8,13 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
+    id: "dead-air-3.0.3",
+    date: "2026-11-19",
+    title: "Dead Air 3.0.3",
+    body: "Forge 1.20.1 / 1.20.4 and NeoForge 1.20.6 / 1.21.1. Near-modern ports catch full 3.0 content parity. Fixes NeoForge walkie hotbar crash, Forge 1.20.4 radio_panel recipe parse, muddy EscScreen GUIs, and a 1.20.6 geo load hang. Needs ESL 1.2.0+, ESC 2.1.0+, RadioTowers 1.3.0+, GeckoLib.",
+    href: "/mods/dead-air",
+  },
+  {
     id: "radio-towers-1.3.5",
     date: "2026-11-19",
     title: "Radio Towers 1.3.5",
