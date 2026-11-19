@@ -8,6 +8,13 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
+    id: "esc-2.1.1",
+    date: "2026-11-19",
+    title: "Extra Special Core 2.1.1",
+    body: "Full loader matrix. Fixes muddy EscScreen chrome on 1.20.2+ (vanilla re-dim after paint) and moves font-license / menu-readme files out of assets so resource reload no longer logs invalid uppercase paths. Still requires ESL.",
+    href: "/mods/esc",
+  },
+  {
     id: "radio-towers-1.3.4",
     date: "2026-11-14",
     title: "Radio Towers 1.3.4",
