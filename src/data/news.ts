@@ -8,6 +8,13 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
+    id: "radio-towers-1.3.5",
+    date: "2026-11-19",
+    title: "Radio Towers 1.3.5",
+    body: "Full loader matrix. EscScreen GUIs on 1.20.2+ use renderWorldDim so Call Airdrop / panel / lobby chrome is not double-dimmed. Update by Extra_Special_K. Requires ESL, ESC, and ESN.",
+    href: "/mods/radio-towers",
+  },
+  {
     id: "esc-2.1.1",
     date: "2026-11-19",
     title: "Extra Special Core 2.1.1",
