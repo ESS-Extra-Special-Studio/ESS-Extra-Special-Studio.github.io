@@ -8,6 +8,13 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
+    id: "dead-air-3.0.4-pip-1.0.2",
+    date: "2026-11-26",
+    title: "Dead Air 3.0.4 + Pip-Boy 1.0.2",
+    body: "Forge 1.20.1 / 1.20.4 and NeoForge 1.20.6 / 1.21.1. Handheld radios finish the walkie→radio rename (legacy item IDs remap). Dimension hops no longer crash radio audio; NeoForge no longer disconnects with the radio on. The Listener cannot follow through portals. Pip-Boy Radio Conversion 1.0.2 matches the radio naming APIs.",
+    href: "/mods/dead-air",
+  },
+  {
     id: "dead-air-3.0.3",
     date: "2026-11-19",
     title: "Dead Air 3.0.3",
