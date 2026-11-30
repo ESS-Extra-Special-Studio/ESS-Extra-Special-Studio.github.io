@@ -8,6 +8,13 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
+    id: "da-305-dl-111-ll-131",
+    date: "2026-11-30",
+    title: "Dead Air 3.0.5 · Dead Letters 1.1.1 · Lootr Liaison 1.3.1",
+    body: "Dead Air: T2 Link no longer needs Signal Upgrade; linked music keeps playing across dimensions; Static Notes only drop during real station broadcasts. Dead Letters: optional dimension/biome/loot_table/stage placement filters. Lootr Liaison stamps loot_table ids so those Lootr filters work. Forge 1.20.1 + NeoForge 1.21.1 (Dead Air also 1.20.4 / 1.20.6).",
+    href: "/mods/dead-air",
+  },
+  {
     id: "dead-air-3.0.4-pip-1.0.2",
     date: "2026-11-26",
     title: "Dead Air 3.0.4 + Pip-Boy 1.0.2",
