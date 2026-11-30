@@ -31,6 +31,7 @@ const dragonwildsCurseForge = {
   "esl-dragonwilds": "https://www.curseforge.com/runescape-dragonwilds/ue4ss-mods/esl-dragonwilds",
   historian: "https://www.curseforge.com/runescape-dragonwilds/ue4ss-mods/skills-of-ashenfall-historian",
   horticulture: "https://www.curseforge.com/runescape-dragonwilds/ue4ss-mods/skills-of-ashenfall-horticulture",
+  "bigger-buckets": "https://www.curseforge.com/runescape-dragonwilds/ue4ss-mods/bigger-buckets",
 };
 
 export const mods: Mod[] = [
@@ -499,6 +500,28 @@ export const mods: Mod[] = [
       { src: "/images/mods/screens/horticulture-mini-primes.jpg", alt: "Six potted Mini Brassica Primes in a row" },
       { src: "/images/mods/screens/horticulture-hymnal.jpg", alt: "The Annotated Hymnal on the grass with its Historian 25 prompt" },
       { src: "/images/mods/screens/horticulture-level-up.jpg", alt: "The game's level-up banner with the Horticulture badge" },
+    ],
+  },
+  {
+    id: "bigger-buckets",
+    name: "Bigger Buckets",
+    short: "Compost buckets and watering cans hold three times as much per fill. Configurable.",
+    long: "Three plots per bucket is kinda wild. Bigger Buckets makes the Compost Bucket, the Large Compost Bucket and every watering can hold more per fill, so one trip to the composter or the water covers a whole bed. Default is three times as much. Nothing else changes: pour rate, tiers and tooltips stay honest about the new capacity.",
+    game: "dragonwilds",
+    ecosystem: "other",
+    status: "shipped",
+    mcVersions: [],
+    loaders: ["UE4SS"],
+    links: {
+      github: "https://github.com/ESS-Extra-Special-Studio/Bigger-Buckets",
+      curseforge: dragonwildsCurseForge["bigger-buckets"],
+    },
+    icon: "/images/mods/bigger-buckets.png",
+    stackNote: "Needs UE4SS 3.0.1 for Dragonwilds. Does not need ESL:DragonWilds.",
+    details: [
+      "At the default x3: Compost Bucket 450, Large Compost Bucket 900, Wooden 600, Bronze 750, Steel 900, Adamant 1050, Rune 1200.",
+      "Open BiggerBuckets\\\\config.txt to set compost_bucket and watering_cans separately from 1 (vanilla) to 20. Decimals work. Restart after editing.",
+      "Everyone in a world should use the same settings. The host most likely decides how much a fill holds; each player's copy decides their tooltip and fill bar.",
     ],
   },
 ];

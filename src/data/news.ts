@@ -8,6 +8,13 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
+    id: "bigger-buckets-1.0.0",
+    date: "2026-11-30",
+    title: "Bigger Buckets 1.0.0 for Dragonwilds",
+    body: "First public release. Compost Bucket, Large Compost Bucket and every watering can hold 3× as much per fill by default. Configurable in config.txt. Needs UE4SS for RuneScape: Dragonwilds.",
+    href: "/mods/bigger-buckets",
+  },
+  {
     id: "da-305-dl-111-ll-131",
     date: "2026-11-30",
     title: "Dead Air 3.0.5 · Dead Letters 1.1.1 · Lootr Liaison 1.3.1",
